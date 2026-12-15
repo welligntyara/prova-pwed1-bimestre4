@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Produto</h1>
+
+        <form id="formulario">
+
+            <label for="nome">Nome do produto:</label>
+            <input type="text" id="nome">
+            <span class="erro" id="erroNome"></span>
+
+            <label for="preco">Preço (R$):</label>
+            <input type="number" id="preco" step="0.01">
+            <span class="erro" id="erroPreco"></span>
+
+            <label for="quantidade">Quantidade em estoque:</label>
+            <input type="number" id="quantidade">
+            <span class="erro" id="erroQuantidade"></span>
+
+            <label for="categoria">Categoria:</label>
+            <select id="categoria">
+                <option value="">Selecione</option>
+                <option value="Eletrônicos">Eletrônicos</option>
+                <option value="Roupas">Roupas</option>
+                <option value="Alimentos">Alimentos</option>
+                <option value="Outros">Outros</option>
+            </select>
+            <span class="erro" id="erroCategoria"></span>
+
+            <label for="sku">Código (SKU):</label>
+            <input type="text" id="sku" placeholder="ABC-1234">
+            <span class="erro" id="erroSku"></span>
+
+            <label for="validade">Data de validade:</label>
+            <input type="text" id="validade" placeholder="dd/mm/aaaa">
+            <span class="erro" id="erroValidade"></span>
+
+            <label class="promocao">
+                <input type="checkbox" id="promocao">
+                Produto em promoção
+            </label>
+
+            <div id="campoDesconto" class="escondido">
+                <label for="desconto">% de desconto:</label>
+                <input type="number" id="desconto">
+                <span class="erro" id="erroDesconto"></span>
+            </div>
+
+            <button type="submit">Cadastrar Produto</button>
+
+            <p id="sucesso"></p>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
